@@ -1,0 +1,27 @@
+
+
+body{
+     display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: rgb(10, 4, 4);
+  color: rgb(211, 9, 16);
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.clock{
+    font-size: 90px;
+  background: #120c0c58;
+  padding: 70px 60px;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgb(238, 81, 57);
+  transition: all 0.3ms ease;
+  cursor:grab;
+}
+.clock:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgb(0, 255, 55);
+    color: rgb(0, 255, 123);
+    background: #0e0a0a;
+}
